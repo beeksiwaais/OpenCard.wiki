@@ -7,3 +7,5 @@ The project fails to build due to the 'woba-rs' library. In the 'build.rs' file,
 Additionally, within 'woba.cpp', the error message "no member named '__cxa_exception_type' in 'std::exception_ptr'" will hinder the compilation of the library. This issue must be addressed by replacing the problematic code with an alternative solution.
 
 [Hypertalk](Hypertalk)
+
+[XFCN & XCMD](XFCN-(external-functions)-&-XCMD-(external-commands))
